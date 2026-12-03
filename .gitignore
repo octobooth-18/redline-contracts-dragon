@@ -1,0 +1,4 @@
+.DS_Store
+._*
+__pycache__/
+badge/apps/neon_dragon/assets/linkedin_*.png
